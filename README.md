@@ -154,3 +154,9 @@ MIT，見 [LICENSE](LICENSE)。部分內容改寫自 speak-human-tw，原作者�
 Install: `npx skills add hansai-art/likeme --skill hans-human-writing`
 
 The pattern catalog format and several pattern categories are adapted from [speak-human-tw](https://github.com/Raymondhou0917/speak-human-tw) by Raymond Hou (MIT). See [NOTICE.md](NOTICE.md).
+
+---
+
+**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 主要貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
+
+**Author** Hans Lin (林思翰), AI director and developer, creator of AITerms.tw and key contributor to Taiwan.md. [About](https://www.techhanlin.tw/about-en/)
